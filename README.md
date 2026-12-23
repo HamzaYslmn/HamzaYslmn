@@ -8,7 +8,7 @@
 <br>
 
 <a href="https://hamzayslmn.github.io/#contact" target="_blank"><img src="https://img.shields.io/static/v1?message=Website&logo=googlechrome&label=&color=121212&logoColor=white&style=for-the-badge" height="26" alt="website" /></a>
-<a href="https://hamzayslmn.github.io/#contact" target="_blank"><img src="https://img.shields.io/static/v1?message=Contact%20me&logo=gmail&label=&color=EA4335&logoColor=white&style=for-the-badge" height="26" alt="contact" /></a>
+<a href="https://hamzayslmn.github.io/#contact" target="_blank"><img src="https://img.shields.io/static/v1?message=E-mail%20me&logo=data:image%2Fsvg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjUyIDQyIDg4IDY2Ij48cGF0aCBmaWxsPSIjNDI4NWY0IiBkPSJNNTggMTA4aDE0Vjc0TDUyIDU5djQzYzAgMy4zMiAyLjY5IDYgNiA2Ii8%2BPHBhdGggZmlsbD0iIzM0YTg1MyIgZD0iTTEyMCAxMDhoMTRjMy4zMiAwIDYtMi42OSA2LTZWNTlsLTIwIDE1Ii8%2BPHBhdGggZmlsbD0iI2ZiYmMwNCIgZD0iTTEyMCA0OHYyNmwyMC0xNXYtOGMwLTcuNDItOC40Ny0xMS42NS0xNC40LTcuMiIvPjxwYXRoIGZpbGw9IiNlYTQzMzUiIGQ9Ik03MiA3NFY0OGwyNCAxOCAyNC0xOHYyNkw5NiA5MiIvPjxwYXRoIGZpbGw9IiNjNTIyMWYiIGQ9Ik01MiA1MXY4bDIwIDE1VjQ4bC01LjYtNC4yYy01Ljk0LTQuNDUtMTQuNC0uMjItMTQuNCA3LjIiLz48L3N2Zz4%3D&label=&color=F1F3F4&style=for-the-badge" height="26" alt="E-mail me" /></a>
 <a href="https://www.linkedin.com/in/hamzayslmn" target="_blank"><img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0A66C2&logoColor=white&style=for-the-badge" height="26" alt="linkedin" /></a>
 <a href="https://www.youtube.com/@HmzaY" target="_blank"><img src="https://img.shields.io/static/v1?message=YouTube&logo=youtube&label=&color=FF0000&logoColor=white&style=for-the-badge" height="26" alt="youtube" /></a>
 
@@ -111,10 +111,6 @@ I bridge **hardware and software**: production **LLM / RAG / AI-agent (MCP)** sy
 
 <img height="165" src="https://streak-stats.demolab.com?user=HamzaYslmn&theme=dark&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E" alt="streak" />
 
-<img src="https://github-profile-trophy.vercel.app/?username=HamzaYslmn&theme=darkhub&no-frame=true&no-bg=true&margin-w=4&column=7" alt="trophies" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=HamzaYslmn&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&hide_border=true" alt="activity graph" width="100%" />
-
 </div>
 
 <!-- ───────────────────────────  FUN  ─────────────────────────── -->
@@ -147,3 +143,4 @@ Maker, anime, and music. I run a YouTube channel teaching programming and embedd
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt="" />
+
