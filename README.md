@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Hamza Yeşilmen, Senior AI Engineer, Engineering Lead at Mountain AI">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+    <img alt="Hamza Yeşilmen, Senior AI Engineer, Engineering Lead at MountainTech+" src="assets/header-light.svg" width="100%">
+  </picture>
 </p>
 
 <div align="center">
@@ -17,6 +21,15 @@ I bridge **hardware and software**: production **LLM, RAG and AI-agent (MCP)** s
 
 - **NVIDIA Jetson Linux:** contributed an [accepted patch](https://forums.developer.nvidia.com/t/fix-jetson-io-py-crashes-due-to-brittle-lsblk-parsing-logic-valueerror/357222) that fixes `jetson-io.py` crashes
 - **Security research:** USOM-confirmed responsible disclosure (Türkiye National Cybersecurity Authority)
+
+### Favorite tech
+
+<p>
+<img src="https://img.shields.io/badge/LLM%20Agents-8E75FF?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" height="28" alt="LLM Agents" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" height="28" alt="FastAPI" />
+<img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" height="28" alt="ESP32" />
+<img src="https://img.shields.io/badge/Robotics-22314E?style=for-the-badge&logo=ros&logoColor=white" height="28" alt="Robotics" />
+</p>
 
 ### Open source
 
@@ -39,7 +52,7 @@ I bridge **hardware and software**: production **LLM, RAG and AI-agent (MCP)** s
 </tr>
 </table>
 
-### At Mountain AI
+### At MountainTech+
 
 - **[HireUp360](https://hireup360.com):** AI recruitment with CV parsing, voice interviews and candidate scoring
 - **AI-assisted CAD & nesting:** sheet-metal nesting with live pricing and Gemini drawing analysis
